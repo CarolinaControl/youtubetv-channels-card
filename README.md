@@ -2,7 +2,7 @@
 
 A Home Assistant dashboard card for YouTube TV on Google TV and Android TV. Pick a TV at the top, then tap a channel to open it on that TV. Everything fits on one screen, and the buttons resize to match.
 
-![The card with a row of TVs above a grid of channels](screenshot.png)
+![The card with a row of TVs above a grid of channels](Screenshot.png)
 
 The screenshot shows channel names. On your dashboard, logos load from YouTube's image servers.
 
